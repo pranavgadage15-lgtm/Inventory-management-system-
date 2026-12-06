@@ -59,7 +59,7 @@ The Inventory Management System is a database management project developed using
 
 👨‍💻 Developer
 
-Pranav Ghadage
+Pranav Gadage 
 
 📄 Project Type
 
